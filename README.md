@@ -56,7 +56,7 @@ Speed does not drop as the reasoning trace grows: time per call is a straight li
 - **One request at a time is as fast as two.** Sending two requests in parallel gave no extra
   throughput, so the research runner sends calls sequentially.
 - **Reproducible output.** With a fixed seed and one request at a time, rerunning the same prompt gave
-  byte-identical reasoning and answers. Concurrent requests broke this (batching changes the numerics).
+  byte-identical reasoning and answers. In a test with two concurrent requests, outputs diverged (most likely from request batching).
 - **Long, unattended runs.** Multi-day runs with checkpointing after every call; a stopped run
   resumes from the last finished call.
 
