@@ -14,7 +14,9 @@ A home AI station that runs a **27-billion-parameter reasoning model on two cons
 | Part | What |
 |---|---|
 | GPUs | 2x NVIDIA GeForce RTX 2080 Ti (Turing, 11 GB GDDR6 each, 22 GB total) |
-| CPU / RAM / board | _to be added_ |
+| CPU | Intel Core i9-10850K (10 cores / 20 threads) |
+| Motherboard | ASUS ROG Maximus XII (Z490) |
+| RAM | DDR4 (size to be confirmed) |
 | OS / driver | _to be added_ |
 | Server | [LM Studio](https://lmstudio.ai) 0.4.29, OpenAI-compatible API on the local network |
 | Model | Qwen3.8-27B (dense), GGUF **Q4_K_M** quantization by unsloth (`Qwen3.8-27B-UD-Q4_K_M.gguf`) |
