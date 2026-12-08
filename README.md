@@ -16,7 +16,7 @@ A home AI station that runs a **27-billion-parameter reasoning model on two cons
 | GPUs | 2x NVIDIA GeForce RTX 2080 Ti (Turing, 11 GB GDDR6 each, 22 GB total) |
 | CPU | Intel Core i9-10850K (10 cores / 20 threads) |
 | Motherboard | ASUS ROG Maximus XII (Z490) |
-| RAM | DDR4 (size to be confirmed) |
+| RAM | 32 GB DDR4 (2x 16 GB) |
 | OS / driver | _to be added_ |
 | Server | [LM Studio](https://lmstudio.ai) 0.4.29, OpenAI-compatible API on the local network |
 | Model | Qwen3.8-27B (dense), GGUF **Q4_K_M** quantization by unsloth (`Qwen3.8-27B-UD-Q4_K_M.gguf`) |
@@ -25,7 +25,10 @@ A home AI station that runs a **27-billion-parameter reasoning model on two cons
 
 ## Performance (measured on the real workload)
 
-From 4,800 chat-completion calls logged in two research runs (Dec 2026): thinking mode on,
+> **Workload: VirtualFed.** All timings below come from the [VirtualFed](https://github.com/gekkoCHI/virtualfed)
+> project (simulated FOMC votes); other projects on this station will get their own tables.
+
+From 4,800 chat-completion calls logged in two VirtualFed research runs (Dec 2026): thinking mode on,
 temperature 0.6, top-p 0.95, top-k 20, outputs of about 300 to 20,000 tokens.
 `secs` is the full wall-clock time of each request (prompt processing included), so these are
 **end-to-end** generation speeds; pure decode is slightly faster.
@@ -72,9 +75,9 @@ added here.
 
 ```
 pip install pandas matplotlib numpy
-python scripts/analyze_timing.py                   # tables + figures from data/calls_timing.csv
+python scripts/analyze_timing.py                   # tables + figures from data/virtualfed_calls_timing.csv
 python scripts/bench_lmstudio.py --base-url http://<station-ip>:1234 --model qwen3.8-27b
 ```
 
-`data/calls_timing.csv` has one row per call: run, finish time, completion tokens, seconds,
+`data/virtualfed_calls_timing.csv` (VirtualFed workload) has one row per call: run, finish time, completion tokens, seconds,
 tokens/second, finish reason. It contains timings only, no prompts or outputs.

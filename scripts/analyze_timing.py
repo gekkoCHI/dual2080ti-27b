@@ -1,4 +1,4 @@
-"""Summarise per-call timings from data/calls_timing.csv and draw the README figures.
+"""Summarise per-call timings from data/virtualfed_calls_timing.csv and draw the README figures.
 
     python scripts/analyze_timing.py
 
@@ -13,7 +13,7 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-df = pd.read_csv(ROOT / "data/calls_timing.csv")
+df = pd.read_csv(ROOT / "data/virtualfed_calls_timing.csv")
 FIG = ROOT / "figures"
 FIG.mkdir(exist_ok=True)
 
