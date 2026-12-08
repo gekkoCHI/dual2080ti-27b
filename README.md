@@ -17,7 +17,7 @@ A home AI station that runs a **27-billion-parameter reasoning model on two cons
 | CPU | Intel Core i9-10850K (10 cores / 20 threads) |
 | Motherboard | ASUS ROG Maximus XII (Z490) |
 | RAM | 32 GB DDR4 (2x 16 GB) |
-| OS / driver | _to be added_ |
+| CUDA (driver, UMD) | 13.3 |
 | Server | [LM Studio](https://lmstudio.ai) 0.4.29, OpenAI-compatible API on the local network |
 | Model | Qwen3.8-27B (dense), GGUF **Q4_K_M** quantization by unsloth (`Qwen3.8-27B-UD-Q4_K_M.gguf`) |
 | Context loaded | 65,536 tokens (model maximum 262,144) |
